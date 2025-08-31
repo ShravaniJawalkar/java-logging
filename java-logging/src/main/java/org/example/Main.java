@@ -1,22 +1,19 @@
 package org.example;
 
-import org.example.logconfig.LogConfig;
 import org.example.model.Employee;
 import org.example.model.LogEntry;
 import org.example.stream.UserStream;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 
-import java.io.IOException;
 import java.util.List;
 import java.util.Map;
-import java.util.logging.Level;
-import java.util.logging.Logger;
 import java.util.stream.Collectors;
 
 public class Main {
-    public static void main(String[] args) {
+    private static final Logger logger = LoggerFactory.getLogger(Main.class);
 
-        Logger log = LogConfig.getLogger();
-        log.log(Level.INFO, "Hello World");
+    public static void main(String[] args) {
         List<LogEntry> logEntries = List.of(
                 new LogEntry("2023-08-30T10:00:00", "user1", "DOWNLOAD", 200),
                 new LogEntry("2023-08-30T10:05:00", "user2", "DOWNLOAD", 2048),
@@ -29,8 +26,8 @@ public class Main {
         String s = map.entrySet().stream()
                 .map(e -> e.getKey() + "=" + e.getValue())
                 .collect(Collectors.joining(", "));
-        log.log(Level.INFO, s);
-      //  Employee manager = new Employee("Bob", 45, "Engineering", 90000, null);
+        logger.info(s);
+        //  Employee manager = new Employee("Bob", 45, "Engineering", 90000, null);
         List<Employee> employees = List.of(
                 new Employee("Alice", 30, "Engineering", 70000, "Bob"),
                 new Employee("Charlie", 25, "Engineering", 60000, "Bob"),
@@ -41,8 +38,8 @@ public class Main {
 
         Map<String, Double> mapList = UserStream.getEmployeeByDepartment(employees);
 
-        String sm =mapList.entrySet().stream().map(e -> e.getKey() + "=" + e.getValue()).collect(Collectors.joining(", "));
-        log.log(Level.INFO, sm);
+        String sm = mapList.entrySet().stream().map(e -> e.getKey() + "=" + e.getValue()).collect(Collectors.joining(", "));
+        logger.info(sm);
     }
 
 

@@ -1,0 +1,105 @@
+2025-08-31 10:19:16 INFO  Main:19 - Hello World
+2025-08-31 10:19:16 INFO  UserStream:19 - Filter log entries for DOWNLOAD action
+2025-08-31 10:19:16 INFO  Main:32 - user2=2148, user1=1224, user3=1000
+2025-08-31 10:19:16 INFO  UserStream:34 - Group employees by their department
+2025-08-31 10:19:16 INFO  UserStream:35 - Find the average salary for each department
+2025-08-31 10:19:16 INFO  UserStream:36 - Find the youngest employee in each department
+2025-08-31 10:19:16 INFO  UserStream:37 - Identify all employees directly reporting to a specific manager
+2025-08-31 10:19:16 INFO  UserStream:38 - Return the results in a way that is efficient for lookup
+2025-08-31 10:19:16 INFO  Main:46 - Average salary by department: Engineering=65000.0, HR=80000.0
+2025-08-31 11:06:13 INFO  org.example.stream.UserStream - UserStream getUserIdWithDataSizeDownloaded
+2025-08-31 11:06:13 INFO  org.example.Main - user2=2148, user1=1224, user3=1000
+2025-08-31 11:06:13 INFO  org.example.stream.UserStream - Group employees by their department
+2025-08-31 11:06:13 INFO  org.example.stream.UserStream - Find the average salary for each department
+2025-08-31 11:06:13 INFO  org.example.stream.UserStream - Find the youngest employee in each department
+2025-08-31 11:06:13 INFO  org.example.stream.UserStream - Identify all employees directly reporting to a specific manager
+2025-08-31 11:06:13 INFO  org.example.stream.UserStream - Return the results in a way that is efficient for lookup
+2025-08-31 11:06:13 INFO  org.example.Main - Engineering=65000.0, HR=80000.0
+2025-08-31 11:06:27 INFO  org.example.stream.UserStream - UserStream getUserIdWithDataSizeDownloaded
+2025-08-31 11:06:27 INFO  org.example.Main - user2=2148, user1=1224, user3=1000
+2025-08-31 11:06:27 INFO  org.example.stream.UserStream - Group employees by their department
+2025-08-31 11:06:27 INFO  org.example.stream.UserStream - Find the average salary for each department
+2025-08-31 11:06:27 INFO  org.example.stream.UserStream - Find the youngest employee in each department
+2025-08-31 11:06:27 INFO  org.example.stream.UserStream - Identify all employees directly reporting to a specific manager
+2025-08-31 11:06:27 INFO  org.example.stream.UserStream - Return the results in a way that is efficient for lookup
+2025-08-31 11:06:27 INFO  org.example.Main - Engineering=65000.0, HR=80000.0
+2025-08-31 11:06:31 INFO  org.example.stream.UserStream - UserStream getUserIdWithDataSizeDownloaded
+2025-08-31 11:06:31 INFO  org.example.Main - user2=2148, user1=1224, user3=1000
+2025-08-31 11:06:31 INFO  org.example.stream.UserStream - Group employees by their department
+2025-08-31 11:06:31 INFO  org.example.stream.UserStream - Find the average salary for each department
+2025-08-31 11:06:31 INFO  org.example.stream.UserStream - Find the youngest employee in each department
+2025-08-31 11:06:31 INFO  org.example.stream.UserStream - Identify all employees directly reporting to a specific manager
+2025-08-31 11:06:31 INFO  org.example.stream.UserStream - Return the results in a way that is efficient for lookup
+2025-08-31 11:06:31 INFO  org.example.Main - Engineering=65000.0, HR=80000.0
+2025-08-31 11:06:33 INFO  org.example.stream.UserStream - UserStream getUserIdWithDataSizeDownloaded
+2025-08-31 11:06:33 INFO  org.example.Main - user2=2148, user1=1224, user3=1000
+2025-08-31 11:06:33 INFO  org.example.stream.UserStream - Group employees by their department
+2025-08-31 11:06:33 INFO  org.example.stream.UserStream - Find the average salary for each department
+2025-08-31 11:06:33 INFO  org.example.stream.UserStream - Find the youngest employee in each department
+2025-08-31 11:06:33 INFO  org.example.stream.UserStream - Identify all employees directly reporting to a specific manager
+2025-08-31 11:06:33 INFO  org.example.stream.UserStream - Return the results in a way that is efficient for lookup
+2025-08-31 11:06:33 INFO  org.example.Main - Engineering=65000.0, HR=80000.0
+2025-08-31 11:06:34 INFO  org.example.stream.UserStream - UserStream getUserIdWithDataSizeDownloaded
+2025-08-31 11:06:35 INFO  org.example.Main - user2=2148, user1=1224, user3=1000
+2025-08-31 11:06:35 INFO  org.example.stream.UserStream - Group employees by their department
+2025-08-31 11:06:35 INFO  org.example.stream.UserStream - Find the average salary for each department
+2025-08-31 11:06:35 INFO  org.example.stream.UserStream - Find the youngest employee in each department
+2025-08-31 11:06:35 INFO  org.example.stream.UserStream - Identify all employees directly reporting to a specific manager
+2025-08-31 11:06:35 INFO  org.example.stream.UserStream - Return the results in a way that is efficient for lookup
+2025-08-31 11:06:35 INFO  org.example.Main - Engineering=65000.0, HR=80000.0
+2025-08-31 11:06:36 INFO  org.example.stream.UserStream - UserStream getUserIdWithDataSizeDownloaded
+2025-08-31 11:06:36 INFO  org.example.Main - user2=2148, user1=1224, user3=1000
+2025-08-31 11:06:36 INFO  org.example.stream.UserStream - Group employees by their department
+2025-08-31 11:06:36 INFO  org.example.stream.UserStream - Find the average salary for each department
+2025-08-31 11:06:36 INFO  org.example.stream.UserStream - Find the youngest employee in each department
+2025-08-31 11:06:36 INFO  org.example.stream.UserStream - Identify all employees directly reporting to a specific manager
+2025-08-31 11:06:36 INFO  org.example.stream.UserStream - Return the results in a way that is efficient for lookup
+2025-08-31 11:06:36 INFO  org.example.Main - Engineering=65000.0, HR=80000.0
+2025-08-31 11:06:37 INFO  org.example.stream.UserStream - UserStream getUserIdWithDataSizeDownloaded
+2025-08-31 11:06:37 INFO  org.example.Main - user2=2148, user1=1224, user3=1000
+2025-08-31 11:06:37 INFO  org.example.stream.UserStream - Group employees by their department
+2025-08-31 11:06:37 INFO  org.example.stream.UserStream - Find the average salary for each department
+2025-08-31 11:06:37 INFO  org.example.stream.UserStream - Find the youngest employee in each department
+2025-08-31 11:06:37 INFO  org.example.stream.UserStream - Identify all employees directly reporting to a specific manager
+2025-08-31 11:06:37 INFO  org.example.stream.UserStream - Return the results in a way that is efficient for lookup
+2025-08-31 11:06:37 INFO  org.example.Main - Engineering=65000.0, HR=80000.0
+2025-08-31 11:06:39 INFO  org.example.stream.UserStream - UserStream getUserIdWithDataSizeDownloaded
+2025-08-31 11:06:39 INFO  org.example.Main - user2=2148, user1=1224, user3=1000
+2025-08-31 11:06:39 INFO  org.example.stream.UserStream - Group employees by their department
+2025-08-31 11:06:39 INFO  org.example.stream.UserStream - Find the average salary for each department
+2025-08-31 11:06:39 INFO  org.example.stream.UserStream - Find the youngest employee in each department
+2025-08-31 11:06:39 INFO  org.example.stream.UserStream - Identify all employees directly reporting to a specific manager
+2025-08-31 11:06:39 INFO  org.example.stream.UserStream - Return the results in a way that is efficient for lookup
+2025-08-31 11:06:39 INFO  org.example.Main - Engineering=65000.0, HR=80000.0
+2025-08-31 11:06:43 INFO  org.example.stream.UserStream - UserStream getUserIdWithDataSizeDownloaded
+2025-08-31 11:06:43 INFO  org.example.Main - user2=2148, user1=1224, user3=1000
+2025-08-31 11:06:43 INFO  org.example.stream.UserStream - Group employees by their department
+2025-08-31 11:06:43 INFO  org.example.stream.UserStream - Find the average salary for each department
+2025-08-31 11:06:43 INFO  org.example.stream.UserStream - Find the youngest employee in each department
+2025-08-31 11:06:43 INFO  org.example.stream.UserStream - Identify all employees directly reporting to a specific manager
+2025-08-31 11:06:43 INFO  org.example.stream.UserStream - Return the results in a way that is efficient for lookup
+2025-08-31 11:06:43 INFO  org.example.Main - Engineering=65000.0, HR=80000.0
+2025-08-31 11:06:45 INFO  org.example.stream.UserStream - UserStream getUserIdWithDataSizeDownloaded
+2025-08-31 11:06:45 INFO  org.example.Main - user2=2148, user1=1224, user3=1000
+2025-08-31 11:06:45 INFO  org.example.stream.UserStream - Group employees by their department
+2025-08-31 11:06:45 INFO  org.example.stream.UserStream - Find the average salary for each department
+2025-08-31 11:06:45 INFO  org.example.stream.UserStream - Find the youngest employee in each department
+2025-08-31 11:06:45 INFO  org.example.stream.UserStream - Identify all employees directly reporting to a specific manager
+2025-08-31 11:06:45 INFO  org.example.stream.UserStream - Return the results in a way that is efficient for lookup
+2025-08-31 11:06:45 INFO  org.example.Main - Engineering=65000.0, HR=80000.0
+2025-08-31 11:06:48 INFO  org.example.stream.UserStream - UserStream getUserIdWithDataSizeDownloaded
+2025-08-31 11:06:48 INFO  org.example.Main - user2=2148, user1=1224, user3=1000
+2025-08-31 11:06:48 INFO  org.example.stream.UserStream - Group employees by their department
+2025-08-31 11:06:48 INFO  org.example.stream.UserStream - Find the average salary for each department
+2025-08-31 11:06:48 INFO  org.example.stream.UserStream - Find the youngest employee in each department
+2025-08-31 11:06:48 INFO  org.example.stream.UserStream - Identify all employees directly reporting to a specific manager
+2025-08-31 11:06:48 INFO  org.example.stream.UserStream - Return the results in a way that is efficient for lookup
+2025-08-31 11:06:48 INFO  org.example.Main - Engineering=65000.0, HR=80000.0
+2025-08-31 11:32:43 INFO  org.example.stream.UserStream - UserStream getUserIdWithDataSizeDownloaded
+2025-08-31 11:32:43 INFO  org.example.Main - user2=2148, user1=1224, user3=1000
+2025-08-31 11:32:43 INFO  org.example.stream.UserStream - Group employees by their department
+2025-08-31 11:32:43 INFO  org.example.stream.UserStream - Find the average salary for each department
+2025-08-31 11:32:43 INFO  org.example.stream.UserStream - Find the youngest employee in each department
+2025-08-31 11:32:43 INFO  org.example.stream.UserStream - Identify all employees directly reporting to a specific manager
+2025-08-31 11:32:43 INFO  org.example.stream.UserStream - Return the results in a way that is efficient for lookup
+2025-08-31 11:32:43 INFO  org.example.Main - Engineering=65000.0, HR=80000.0
