@@ -24,6 +24,11 @@ public class Main {
                 new LogEntry("2023-08-30T10:15:00", "user3", "DOWNLOAD", 1000),
                 new LogEntry("2023-08-30T10:15:00", "user2", "DOWNLOAD", 100)
         );
+        try {
+            Thread.sleep(300000);
+        } catch (InterruptedException e) {
+           logger.error(e);
+        }
 
         Map<String, Integer> map = UserStream.getUserIdWithDataSizeDownloaded(logEntries);
         String s = map.entrySet().stream()
