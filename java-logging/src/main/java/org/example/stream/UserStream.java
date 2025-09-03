@@ -16,6 +16,7 @@ public class UserStream {
     public static Map<String, Integer> getUserIdWithDataSizeDownloaded(List<LogEntry> configList) {
 
         logger.log(Level.INFO, "UserStream getUserIdWithDataSizeDownloaded");
+        logger.setLevel(Level.INFO);
         return configList.stream().filter(entry -> entry.getAction().equals("DOWNLOAD")).
                 sorted(Comparator.comparing(LogEntry::getDataSize).reversed()).
                 collect(Collectors.groupingBy(LogEntry::getUserId, LinkedHashMap::new, Collectors.mapping(LogEntry::getDataSize, Collectors.summingInt(Integer::intValue))));
