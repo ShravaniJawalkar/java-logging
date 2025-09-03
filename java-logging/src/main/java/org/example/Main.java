@@ -27,6 +27,12 @@ public class Main {
                 .map(e -> e.getKey() + "=" + e.getValue())
                 .collect(Collectors.joining(", "));
         logger.info(s);
+        try {
+            Thread.sleep(300000);
+        } catch (Exception e) {
+            logger.error("Error", e);
+        }
+
         //  Employee manager = new Employee("Bob", 45, "Engineering", 90000, null);
         List<Employee> employees = List.of(
                 new Employee("Alice", 30, "Engineering", 70000, "Bob"),
