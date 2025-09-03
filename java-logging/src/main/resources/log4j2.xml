@@ -3,35 +3,37 @@
     <Appenders>
         <!-- Log to console -->
         <Console name="Console" target="SYSTEM_OUT">
-            <PatternLayout pattern="%d{yyyy-MM-dd HH:mm:ss} %-5p %c{1}:%L - %m%n"/>
+            <PatternLayout pattern="%d{yyyy-MM-dd HH:mm:ss} [%thread] %-5level %logger{36} - %msg%n"/>
         </Console>
-        <file name="FileLogger" fileName="logs/app.log" append="true">
-            <PatternLayout pattern="%d{yyyy-MM-dd HH:mm:ss} %-5p %c{1}:%L - %m%n"/>
-        </file>
-        <file name="RollingFile" fileName="logs/rolling.log"
-              filePattern="logs/$${date:yyyy-MM}/app-%d{MM-dd-yyyy}-%i.log.gz">
+        <File name="FileLogger" fileName="logs/app.log" append="true">
+            <PatternLayout pattern="%d{yyyy-MM-dd HH:mm:ss} [%thread] %-5level %logger{36} - %msg%n"/>
+        </File>
+        <RollingFile name="RollingFile" fileName="logs/rolling.log"
+                     filePattern="logs/$${date:yyyy-MM}/app-%d{MM-dd-yyyy}-%i.log.gz" append="true">
             <PatternLayout>
-                <pattern>%d{yyyy-MM-dd HH:mm:ss} %-5p %c{1}:%L - %m%n</pattern>
+                <pattern>%d{yyyy-MM-dd HH:mm:ss} [%thread] %-5level %logger{36} [%X{operation}] - %msg%n</pattern>
             </PatternLayout>
             <Policies>
                 <TimeBasedTriggeringPolicy interval="1" modulate="true"/>
                 <SizeBasedTriggeringPolicy size="10MB"/>
             </Policies>
             <DefaultRolloverStrategy max="20"/>
-        </file>
+        </RollingFile>
+        <Async name="AsyncFileLogger">
+            <AppenderRef ref="Console"/>
+            <AppenderRef ref="FileLogger"/>
+            <AppenderRef ref="RollingFile"/>
+        </Async>
     </Appenders>
     <Loggers>
         <!-- Application logs -->
         <Logger name="org.example" level="DEBUG" additivity="false">
-            <AppenderRef ref="Console"/>
-            <AppenderRef ref="FileLogger"/>
-            <AppenderRef ref="RollingFile"/>
+          <AppenderRef ref="AsyncFileLogger"/>
         </Logger>
         <!-- Root logger (fallback) -->
         <Root level="INFO">
-            <AppenderRef ref="Console"/>
-            <AppenderRef ref="FileLogger"/>
-            <AppenderRef ref="RollingFile"/>
+            <AppenderRef ref="AsyncFileLogger"/>
         </Root>
     </Loggers>
 </Configuration>
+
