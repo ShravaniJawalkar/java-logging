@@ -1,14 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<Configuration status="WARN">
+<Configuration status="WARN" >
     <Appenders>
         <!-- Log to console -->
         <Console name="Console" target="SYSTEM_OUT">
             <PatternLayout pattern="%d{yyyy-MM-dd HH:mm:ss} %-5p %c{1}:%L - %m%n"/>
         </Console>
-        <file name="FileLogger" fileName="logs/app.log" append="true">
+        <File name="FileLogger" fileName="logs/app.log" append="true">
             <PatternLayout pattern="%d{yyyy-MM-dd HH:mm:ss} %-5p %c{1}:%L - %m%n"/>
-        </file>
-        <file name="RollingFile" fileName="logs/rolling.log"
+        </File>
+        <CustomAppender name="CustomAppender">
+            <PatternLayout pattern="%d{yyyy-MM-dd HH:mm:ss} %-5p %c{1}:%L - %m%n"/>
+        </CustomAppender>
+        <RollingFile name="RollingFile" fileName="logs/rolling.log"
               filePattern="logs/$${date:yyyy-MM}/app-%d{MM-dd-yyyy}-%i.log.gz">
             <PatternLayout>
                 <pattern>%d{yyyy-MM-dd HH:mm:ss} %-5p %c{1}:%L - %m%n</pattern>
@@ -18,7 +21,7 @@
                 <SizeBasedTriggeringPolicy size="10MB"/>
             </Policies>
             <DefaultRolloverStrategy max="20"/>
-        </file>
+        </RollingFile>
     </Appenders>
     <Loggers>
         <!-- Application logs -->
@@ -26,12 +29,15 @@
             <AppenderRef ref="Console"/>
             <AppenderRef ref="FileLogger"/>
             <AppenderRef ref="RollingFile"/>
+            <AppenderRef ref="CustomAppender"/>
         </Logger>
         <!-- Root logger (fallback) -->
         <Root level="INFO">
             <AppenderRef ref="Console"/>
             <AppenderRef ref="FileLogger"/>
             <AppenderRef ref="RollingFile"/>
+            <AppenderRef ref="CustomAppender"/>
         </Root>
     </Loggers>
 </Configuration>
+
